@@ -1,0 +1,11 @@
+# config/brand.yml
+# Customize the styled PDF (colors, title, footer, logo).
+title: "Digital Health — Top 5 Weekly Trends"
+footer_text: "Informational only — verify with primary sources."
+logo_path: "assets/logo.png"   # optional; leave empty if not used
+
+colors:
+  primary: "#0B6EEF"     # header bar, rules, accents
+  on_primary: "#FFFFFF"  # text over primary
+  accent: "#2DD4BF"
+  muted: "#666A73"
